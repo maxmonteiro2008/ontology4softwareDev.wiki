@@ -1,4 +1,4 @@
-A ferramenta escolhida para apoiar o desenvolvimento de modelos conceituais é o Gaphor 
+A ferramenta escolhida para apoiar o desenvolvimento de modelos conceituais é o 
 [Gaphor](https://gaphor.org/)
 
 O projeto desenvolveu plugins para que essa ferramenta suportasse o uso de ontologias computacionais
